@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/ffmpeg": "^0.13.0",
     "@ffmpeg/util": "^0.12.2",
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.2.7",
