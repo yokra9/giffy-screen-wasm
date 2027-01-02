@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.13.0",
-    "@ffmpeg/util": "^0.12.2",
+    "@ffmpeg/util": "^0.13.0",
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.2.7",
     "react-dom": "^19.3.1",
